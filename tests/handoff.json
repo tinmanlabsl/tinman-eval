@@ -1,0 +1,24 @@
+{
+  "producer": "desk.local",
+  "run_id": "desk-run",
+  "data": {
+    "expected": "parent_present",
+    "observed": "parent_absent",
+    "reason_code": "missing_parent",
+    "spans": [
+      {
+        "id": "support"
+      },
+      {
+        "id": "calendar",
+        "parent_id": null
+      }
+    ]
+  },
+  "evidence_origin": "synthetic",
+  "case_id": "handoff.parent",
+  "case_version": "1",
+  "attempt_id": "desk-attempt",
+  "trace_id": "desk-trace",
+  "v": 1
+}
