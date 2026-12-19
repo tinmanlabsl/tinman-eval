@@ -1,0 +1,1 @@
+{"v": 1, "case_id": "booking.confirmation", "case_version": "1", "pack_version": "local.1", "oracle": "confirmation_matches_record.v1", "fixture": "synthetic.empty_calendar", "expected_claim": false}
